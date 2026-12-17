@@ -1,0 +1,324 @@
+{
+  "H1_text_to_image_2000": {
+    "R@1": 40.95000076293945,
+    "R@5": 69.4000015258789,
+    "R@10": 81.30000305175781
+  },
+  "H1_image_to_text_2000": {
+    "R@1": 45.54999923706055,
+    "R@5": 73.75,
+    "R@10": 83.55000305175781
+  },
+  "dev_text_to_image_200": {
+    "R@1": 70.5,
+    "R@5": 95.5,
+    "R@10": 99.0
+  },
+  "H2_query_form": {
+    "a_tam_aciklama": {
+      "R@1": 34.66666793823242,
+      "R@5": 63.666664123535156,
+      "R@10": 76.0
+    },
+    "b_yalniz_isimler": {
+      "R@1": 23.0,
+      "R@5": 46.33333206176758,
+      "R@10": 58.33333206176758
+    },
+    "c_ilk_bes_kelime": {
+      "R@1": 11.333333969116211,
+      "R@5": 33.333335876464844,
+      "R@10": 46.66666793823242
+    },
+    "d_turkce": {
+      "R@1": 0.6666666865348816,
+      "R@5": 3.3333334922790527,
+      "R@10": 5.0
+    }
+  },
+  "H3_gallery_size": {
+    "500": {
+      "R@1": 53.66666793823242,
+      "R@5": 88.33333587646484,
+      "R@10": 93.66666412353516
+    },
+    "2000": {
+      "R@1": 34.66666793823242,
+      "R@5": 63.666664123535156,
+      "R@10": 76.0
+    },
+    "5000": {
+      "R@1": 28.0,
+      "R@5": 49.66666793823242,
+      "R@10": 62.0
+    }
+  },
+  "H4_mean5_all_2000": {
+    "R@1": 58.89999771118164,
+    "R@5": 84.19999694824219,
+    "R@10": 91.94999694824219
+  },
+  "H4_failed_queries": [
+    {
+      "query_image_id": 152686,
+      "query": "Tennis player serving  a tennis ball on a clay court",
+      "top_image_ids": [
+        182923,
+        410496,
+        328430,
+        39951,
+        390902,
+        485027,
+        98853,
+        88970,
+        403122,
+        551804
+      ],
+      "top_captions": [
+        "A woman swinging a tennis racquet on a tennis court.",
+        "A man plays tennis during a competition while a crowd looks on.",
+        "A tennis ball and a woman with a racket on a tennis court.",
+        "A young boy taking a swing at a tennis ball",
+        "A man standing on a tennis court holding a racquet."
+      ],
+      "rank_single": 32,
+      "rank_mean5": 29,
+      "found_in_top10_with_mean5": false
+    },
+    {
+      "query_image_id": 133244,
+      "query": "A man holding a tennis racquet on a tennis court.",
+      "top_image_ids": [
+        199310,
+        390902,
+        438876,
+        343218,
+        261097,
+        31217,
+        64718,
+        410496,
+        342128,
+        485027
+      ],
+      "top_captions": [
+        "An old person is holding a tennis racket.",
+        "A man standing on a tennis court holding a racquet.",
+        "A senior tennis player prepares to backhand the ball.",
+        "a man with a tennis racket gets ready to swing his racket",
+        "a man plays tennis in front of a large audience"
+      ],
+      "rank_single": 55,
+      "rank_mean5": 29,
+      "found_in_top10_with_mean5": false
+    },
+    {
+      "query_image_id": 5503,
+      "query": "a man standing in front of a toilet taking a piss",
+      "top_image_ids": [
+        3156,
+        484415,
+        383606,
+        474095,
+        55002,
+        129322,
+        38070,
+        581615,
+        267946,
+        229358
+      ],
+      "top_captions": [
+        "A young man bending next to a toilet.",
+        "A hand is reaching out to the top if a toilet.",
+        "A blue corner sink with a man reflected in the above mirrors.",
+        "A man sitting on a toilet with a cigarette and beer can in hand.",
+        "A metallic toilet sitting in a small bathroom."
+      ],
+      "rank_single": 11,
+      "rank_mean5": 4,
+      "found_in_top10_with_mean5": true
+    },
+    {
+      "query_image_id": 309495,
+      "query": "A toilet that is in a bathroom with the lid up.",
+      "top_image_ids": [
+        38070,
+        331352,
+        234413,
+        455981,
+        581615,
+        251065,
+        551304,
+        104803,
+        332455,
+        360564
+      ],
+      "top_captions": [
+        "A white toilet sitting next to a trash can in a restroom.",
+        "A small closed toilet in a cramped space.",
+        "A white toilet sitting in a bathroom stall next to a TP dispenser.",
+        "A white toilet that does not have it's seat down.",
+        "A picture of a white toilet in the rest room."
+      ],
+      "rank_single": 25,
+      "rank_mean5": 1,
+      "found_in_top10_with_mean5": true
+    },
+    {
+      "query_image_id": 499313,
+      "query": "A deep dish and thick crusted pizza with toppings.",
+      "top_image_ids": [
+        337498,
+        456143,
+        159112,
+        142092,
+        532129,
+        429623,
+        476787,
+        351331,
+        192191,
+        43581
+      ],
+      "top_captions": [
+        "A large slice of pizza with cheese and marinara sauce on a plate.",
+        "A table full of different foods, such as pizza, fries, and a sandwich.",
+        "A pizza covered with various toppings and some fruit wedges.",
+        "A pizza with vegetables and cheese resting on a board.",
+        "A cheese pizza sitting on top of white paper and a large plate."
+      ],
+      "rank_single": 42,
+      "rank_mean5": 24,
+      "found_in_top10_with_mean5": false
+    },
+    {
+      "query_image_id": 565877,
+      "query": "A woman sitting on the couch with her laptop in the house.",
+      "top_image_ids": [
+        271728,
+        63602,
+        51610,
+        553788,
+        455937,
+        106235,
+        568710,
+        492758,
+        166478,
+        82765
+      ],
+      "top_captions": [
+        "A fat orange cat on a couch beside a TV remote",
+        "A laptop computer sitting on top of a white desk.",
+        "A young girl watches a laptop on a bed.",
+        "there is a woman laying in a bed using a lap top",
+        "A man sits on a chair and plays video games."
+      ],
+      "rank_single": 15,
+      "rank_mean5": 1,
+      "found_in_top10_with_mean5": true
+    },
+    {
+      "query_image_id": 530146,
+      "query": "A white plate topped with a sandwich and sliced veggies.",
+      "top_image_ids": [
+        430056,
+        227985,
+        293044,
+        339442,
+        293858,
+        167572,
+        157418,
+        465430,
+        314182,
+        561889
+      ],
+      "top_captions": [
+        "A cut in half sandwich sitting inside of a microwave.",
+        "Two sandwiches cut in half sitting on top of a white plate.",
+        "A plastic dish with the food sectioned off.",
+        "A sandwich and some grapes are sitting on top of a tablecloth.",
+        "A sandwich on toasted bread, with a salad and a bottle of water."
+      ],
+      "rank_single": 78,
+      "rank_mean5": 15,
+      "found_in_top10_with_mean5": false
+    },
+    {
+      "query_image_id": 530470,
+      "query": "A field full of people flying kites in a cloudy blue sky.",
+      "top_image_ids": [
+        433515,
+        159399,
+        305317,
+        67406,
+        14439,
+        163117,
+        361730,
+        432898,
+        527528,
+        299553
+      ],
+      "top_captions": [
+        "a large kite on a field of green grass",
+        "A person in a field flying a kite in the sky.",
+        "Several people standing in a green field together while flying kites.",
+        "A pair of men fly a kite in a grassy field.",
+        "Some people in a grass field flying a kite in the sky."
+      ],
+      "rank_single": 12,
+      "rank_mean5": 5,
+      "found_in_top10_with_mean5": true
+    },
+    {
+      "query_image_id": 434230,
+      "query": "A vendor has lots of different vases for sale.",
+      "top_image_ids": [
+        97585,
+        370042,
+        21465,
+        262631,
+        31050,
+        555972,
+        249025,
+        577735,
+        530457,
+        213224
+      ],
+      "top_captions": [
+        "A wall with different types of decorations of art pieces.",
+        "Large assortment of small and large vases displayed outdoors.",
+        "A dirty table has incense burners on it.",
+        "A large glass vase with leaves painted on it's sides.",
+        "A vase with various flowers in it on a display case."
+      ],
+      "rank_single": 15,
+      "rank_mean5": 3,
+      "found_in_top10_with_mean5": true
+    },
+    {
+      "query_image_id": 571313,
+      "query": "A small room with different types of furniture and appliances that it makes it hard to tell what type of room it is.",
+      "top_image_ids": [
+        366141,
+        379441,
+        416534,
+        232088,
+        128148,
+        494913,
+        395701,
+        106235,
+        189310,
+        57238
+      ],
+      "top_captions": [
+        "a cat laying on top of a chair in the living room",
+        "A living room filled with furniture and a book shelf filled with books.",
+        "A room with table, chair, tv monitor and stand",
+        "A living room filled with furniture and decor.",
+        "A large living room with leather couches and wood flooring"
+      ],
+      "rank_single": 58,
+      "rank_mean5": 8,
+      "found_in_top10_with_mean5": true
+    }
+  ],
+  "H4_fixed_by_mean5": 6
+}
